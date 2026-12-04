@@ -5,7 +5,8 @@ class FileTypeTest extends TestCase
 {
     // digunakan untuk test per file yang dibuat
     private $projectFiles = [
-        'index.php'
+        'index.php',
+        'galery.php',
     ];
 
     public function test_files_exist()
